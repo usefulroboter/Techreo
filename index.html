@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REACH-15 &mdash; J6 Cobot Extension Boom</title>
+<meta name="description" content="The REACH-15 is a 15-foot J6 extension boom for six-axis cobots — engineered for deep-cavity inspection, sampling, and access work where no arm can otherwise reach.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__mark">
+      <span class="nav__mark-code">R15</span>
+      <span class="nav__mark-name">REACH&#8209;15</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#spec">Specification</a>
+      <a href="#cases">Field Sheets</a>
+      <a href="#compat">Compatibility</a>
+      <a href="#quote">Request Quote</a>
+    </nav>
+    <a href="#quote" class="nav__cta">Get a Quote</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="top" class="hero">
+  <div class="hero__media">
+    <img src="images/hero.jpg" alt="Two FANUC six-axis cobots joined by a 15-foot aluminum J6 extension boom in a robotics lab" />
+    <div class="hero__scrim"></div>
+    <svg class="hero__grid" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <pattern id="gridPattern" width="5" height="5" patternUnits="userSpaceOnUse">
+          <path d="M 5 0 L 0 0 0 5" fill="none" stroke="rgba(140,197,63,0.12)" stroke-width="0.15"/>
+        </pattern>
+      </defs>
+      <rect width="100" height="100" fill="url(#gridPattern)" />
+    </svg>
+  </div>
+
+  <div class="hero__content">
+    <p class="eyebrow"><span class="eyebrow__dot"></span>DWG NO. R15&#8209;J6&#8209;001 &nbsp;/&nbsp; MATERIAL: 6061&#8209;T6 ALUMINUM</p>
+    <h1 class="hero__title">A FIFTEEN&#8209;FOOT<br><span class="hero__title-accent">ARM EXTENSION.</span></h1>
+    <p class="hero__sub">The REACH&#8209;15 mounts between the J5 and J6 flanges of your six&#8209;axis cobot and pushes its working envelope fifteen feet deeper &mdash; into blade cavities, box girders, silos, ductwork, and rocket interstages no unmodified arm can enter.</p>
+    <div class="hero__actions">
+      <a href="#cases" class="btn btn--primary">View Field Sheets</a>
+      <a href="#spec" class="btn btn--ghost">See Specification &rarr;</a>
+    </div>
+  </div>
+
+  <div class="hero__specbar">
+    <div class="specbar__item">
+      <span class="specbar__value">15<small>ft</small></span>
+      <span class="specbar__label">Extension length</span>
+    </div>
+    <div class="specbar__item">
+      <span class="specbar__value">J5&#8594;J6</span>
+      <span class="specbar__label">Flange interface</span>
+    </div>
+    <div class="specbar__item">
+      <span class="specbar__value">&plusmn;0.3<small>mm</small></span>
+      <span class="specbar__label">Repeatability at tip*</span>
+    </div>
+    <div class="specbar__item">
+      <span class="specbar__value">4.1<small>kg</small></span>
+      <span class="specbar__label">Boom mass</span>
+    </div>
+    <div class="specbar__item">
+      <span class="specbar__value">IP54</span>
+      <span class="specbar__label">Ingress rating</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM / SIGNATURE SCHEMATIC -->
+<section class="reach">
+  <div class="reach__text">
+    <p class="section-kicker">01 &mdash; THE PROBLEM WITH SHORT ARMS</p>
+    <h2>Your cobot's envelope stops<br>where the real work starts.</h2>
+    <p class="reach__body">Wind blade cavities, box girders, mixing vats, duct trunks, and rocket interstages share one trait: the feature of interest sits <em>deep</em> inside a narrow void, well past where a stock J6 tool flange can go. Standing the whole robot on a gantry and driving it inward isn't always possible &mdash; the entry port is the only access you get. REACH&#8209;15 turns that single entry point into fifteen feet of working depth, without touching the cobot's native kinematics or safety-rated motion limits.</p>
+  </div>
+
+  <div class="reach__diagram" aria-hidden="true">
+    <svg viewBox="0 0 640 360" class="reach-svg">
+      <!-- cavity outline -->
+      <rect x="230" y="40" width="380" height="280" rx="6" class="rs-cavity" />
+      <line x1="230" y1="40" x2="230" y2="320" class="rs-mouth" />
+      <!-- human/arm scale reference -->
+      <g class="rs-armgroup">
+        <circle cx="70" cy="180" r="14" class="rs-joint" />
+        <line x1="70" y1="180" x2="150" y2="150" class="rs-limb" />
+        <circle cx="150" cy="150" r="10" class="rs-joint" />
+        <line x1="150" y1="150" x2="230" y2="180" class="rs-limb" />
+        <circle cx="230" cy="180" r="10" class="rs-joint rs-joint--accent" />
+      </g>
+      <!-- extension boom penetrating cavity -->
+      <line x1="230" y1="180" x2="590" y2="180" class="rs-boom" stroke-dasharray="1000" stroke-dashoffset="1000" />
+      <circle cx="590" cy="180" r="9" class="rs-tip" />
+      <!-- dimension line -->
+      <line x1="230" y1="330" x2="590" y2="330" class="rs-dim" />
+      <line x1="230" y1="322" x2="230" y2="338" class="rs-dim" />
+      <line x1="590" y1="322" x2="590" y2="338" class="rs-dim" />
+      <text x="410" y="352" text-anchor="middle" class="rs-dimtext">15'&#8211;0" REACH</text>
+      <text x="35" y="220" text-anchor="middle" class="rs-label">J6 FLANGE</text>
+      <text x="590" y="150" text-anchor="middle" class="rs-label rs-label--accent">SENSOR / TOOL</text>
+    </svg>
+  </div>
+</section>
+
+<!-- SPEC -->
+<section id="spec" class="spec">
+  <p class="section-kicker section-kicker--light">02 &mdash; SPECIFICATION</p>
+  <h2 class="spec__title">Built to disappear into your robot's motion profile.</h2>
+
+  <div class="spec__grid">
+    <div class="spec__row"><span>Extension length</span><span>15 ft (4.57 m), field-trimmable to 10 ft / 12 ft</span></div>
+    <div class="spec__row"><span>Tube material</span><span>6061-T6 aluminum, hard-anodized</span></div>
+    <div class="spec__row"><span>Mounting interface</span><span>ISO 9409-1-50-4-M6 (J5 side) / customer tool flange (tip)</span></div>
+    <div class="spec__row"><span>Boom mass</span><span>4.1 kg (empty) / 6.8 kg (with standard sensor head)</span></div>
+    <div class="spec__row"><span>Max tip payload</span><span>1.5 kg dynamic, 3.0 kg static</span></div>
+    <div class="spec__row"><span>Repeatability at tip*</span><span>&plusmn;0.3 mm, measured at full extension, static load</span></div>
+    <div class="spec__row"><span>Pass-through utilities</span><span>Ethernet, RS-485, 24VDC, shielded coax &mdash; internal routing</span></div>
+    <div class="spec__row"><span>Ingress rating</span><span>IP54 standard / IP65 sealed option</span></div>
+    <div class="spec__row"><span>Compatible controllers</span><span>FANUC R-30iB/iB Plus, and other six-axis cobots with open J6 tool flange access</span></div>
+    <div class="spec__row"><span>Rated deflection</span><span>&lt; 4 mm at tip, full extension, rated payload</span></div>
+  </div>
+  <p class="spec__footnote">*Repeatability figures are representative and will vary by host arm, payload, and calibration routine. Confirm against your application's tolerance stack before specifying.</p>
+</section>
+
+<!-- CASE STUDIES -->
+<section id="cases" class="cases">
+  <div class="cases__intro">
+    <p class="section-kicker">03 &mdash; FIELD SHEETS</p>
+    <h2>Five voids. One boom.</h2>
+    <p class="cases__sub">Each sheet below documents a real class of deep-cavity work the REACH&#8209;15 was engineered around. Diagrams are schematic, not to exact scale.</p>
+  </div>
+
+  <div class="cases__grid">
+
+    <!-- CASE 04: Wind Turbine Blade -->
+    <article class="case" id="case-04">
+      <div class="case__visual">
+        <svg viewBox="0 0 400 260" class="case-svg" aria-hidden="true">
+          <path d="M20 130 C 60 60, 180 40, 380 30 L 380 45 C 190 60, 80 90, 40 145 C 80 190, 190 210, 380 220 L380 235 C 180 225, 60 200, 20 130 Z" class="cs-outline"/>
+          <line x1="60" y1="130" x2="60" y2="130" class="cs-dot"/>
+          <path d="M40 130 L 320 128" class="cs-boom" stroke-dasharray="600" stroke-dashoffset="600"/>
+          <circle cx="320" cy="128" r="6" class="cs-tip"/>
+          <circle cx="45" cy="130" r="10" class="cs-mount"/>
+          <text x="200" y="20" class="cs-tag">ROOT-END ENTRY &middot; INTERNAL SHEAR WEB</text>
+        </svg>
+      </div>
+      <div class="case__body">
+        <span class="case__num">SHEET 04</span>
+        <h3>Wind Turbine Blade<br>Internal Structural Audits</h3>
+        <p>The hollow root and mid-sections of utility-scale blades must be inspected internally for delamination and layup flaws. Entering from the open root end, REACH&#8209;15 plunges the cobot's laser scanner deep into the interior cavity and runs it along the internal shear webs &mdash; territory a stock arm can't reach past the first few feet.</p>
+        <ul class="case__facts">
+          <li>Entry point: open blade root</li>
+          <li>Target: shear web bond lines, delamination</li>
+          <li>Payload: laser line scanner</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- CASE 05: Bridge Box Girder -->
+    <article class="case" id="case-05">
+      <div class="case__visual">
+        <svg viewBox="0 0 400 260" class="case-svg" aria-hidden="true">
+          <rect x="30" y="70" width="340" height="120" class="cs-outline" />
+          <line x1="30" y1="130" x2="370" y2="130" class="cs-outline cs-outline--faint" />
+          <circle cx="60" cy="130" r="10" class="cs-mount"/>
+          <path d="M60 130 L 330 130" class="cs-boom" stroke-dasharray="600" stroke-dashoffset="600"/>
+          <circle cx="330" cy="130" r="6" class="cs-tip"/>
+          <rect x="20" y="90" width="20" height="80" class="cs-outline cs-outline--faint"/>
+          <text x="200" y="230" class="cs-tag">ACCESS PORT &middot; HOLLOW BOX GIRDER</text>
+        </svg>
+      </div>
+      <div class="case__body">
+        <span class="case__num">SHEET 05</span>
+        <h3>Bridge Box Girder<br>Internal Infrastructure Mapping</h3>
+        <p>Highway bridges rely on long, dark, hollow box girders running beneath the deck. Mounted on a mobile gantry and staged at an access port, a cobot extends REACH&#8209;15 down the girder run to map interior welds and concrete integrity without a crew walking the tunnel.</p>
+        <ul class="case__facts">
+          <li>Entry point: girder access port</li>
+          <li>Target: weld seams, concrete integrity</li>
+          <li>Payload: LIDAR / ultrasonic sensor package</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- CASE 06: Silo / Vat -->
+    <article class="case" id="case-06">
+      <div class="case__visual">
+        <svg viewBox="0 0 400 260" class="case-svg" aria-hidden="true">
+          <path d="M140 20 L 260 20 L 275 220 L 125 220 Z" class="cs-outline"/>
+          <ellipse cx="200" cy="20" rx="60" ry="10" class="cs-outline"/>
+          <circle cx="200" cy="30" r="9" class="cs-mount"/>
+          <path d="M200 30 L 200 195" class="cs-boom" stroke-dasharray="600" stroke-dashoffset="600"/>
+          <circle cx="200" cy="195" r="6" class="cs-tip"/>
+          <text x="200" y="245" class="cs-tag">VERTICAL PLUNGE &middot; SILO / VAT WALL</text>
+        </svg>
+      </div>
+      <div class="case__body">
+        <span class="case__num">SHEET 06</span>
+        <h3>Industrial Silo &amp; Chemical Vat<br>Wall Scraping / Sampling</h3>
+        <p>Grain silos and deep mixing vats need periodic wall inspection or core sampling. REACH&#8209;15 works as a deep plunge mechanism, lowering sensor cups or lightweight scrapers far below the rim &mdash; keeping operators off a confined-space entry permit and away from engulfment and toxic-atmosphere hazards entirely.</p>
+        <ul class="case__facts">
+          <li>Entry point: top hatch / access rim</li>
+          <li>Target: wall integrity, material sampling</li>
+          <li>Payload: sensor cup or scraper end-effector</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- CASE 07: HVAC Ductwork -->
+    <article class="case" id="case-07">
+      <div class="case__visual">
+        <svg viewBox="0 0 400 260" class="case-svg" aria-hidden="true">
+          <rect x="30" y="100" width="340" height="60" class="cs-outline"/>
+          <circle cx="60" cy="130" r="9" class="cs-mount"/>
+          <path d="M60 130 L 330 130" class="cs-boom" stroke-dasharray="600" stroke-dashoffset="600"/>
+          <circle cx="330" cy="130" r="6" class="cs-tip"/>
+          <path d="M330 130 L 345 122 M330 130 L 345 138" class="cs-outline cs-outline--faint"/>
+          <text x="200" y="200" class="cs-tag">TRUNK LINE &middot; DEEP DUCT ACCESS</text>
+        </svg>
+      </div>
+      <div class="case__body">
+        <span class="case__num">SHEET 07</span>
+        <h3>Large HVAC Main Ductwork<br>Decontamination</h3>
+        <p>Primary air handling trunks in large commercial complexes run several feet wide but stay deep and inaccessible for their full length. A REACH&#8209;15-equipped cobot reaches down long vertical or horizontal trunk runs to apply sanitizing spray or run a visual duct audit in a single clean pass.</p>
+        <ul class="case__facts">
+          <li>Entry point: duct access panel</li>
+          <li>Target: interior surface, contamination</li>
+          <li>Payload: sanitizing wand or inspection camera</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- CASE 08: Rocket Fuselage -->
+    <article class="case" id="case-08">
+      <div class="case__visual">
+        <svg viewBox="0 0 400 260" class="case-svg" aria-hidden="true">
+          <ellipse cx="60" cy="130" rx="30" ry="90" class="cs-outline"/>
+          <path d="M60 40 L 370 40 M60 220 L 370 220" class="cs-outline cs-outline--faint"/>
+          <circle cx="60" cy="130" r="9" class="cs-mount"/>
+          <path d="M75 130 L 340 130" class="cs-boom" stroke-dasharray="600" stroke-dashoffset="600"/>
+          <circle cx="340" cy="130" r="6" class="cs-tip"/>
+          <text x="200" y="245" class="cs-tag">INTERSTAGE RING &middot; SEAM SCAN</text>
+        </svg>
+      </div>
+      <div class="case__body">
+        <span class="case__num">SHEET 08</span>
+        <h3>Rocket Fuselage<br>Interstage Core Inspection</h3>
+        <p>Inspecting interior seams and thermal protection layup inside a 15&ndash;30 ft wide booster interstage is one of the most access-restricted jobs in aerospace manufacturing. Staged at the cylinder's edge, REACH&#8209;15 lets the cobot scan deep into the interstage adapter ring without a technician or lift platform ever entering the stage.</p>
+        <ul class="case__facts">
+          <li>Entry point: stage edge / adapter ring</li>
+          <li>Target: seam integrity, TPS layup</li>
+          <li>Payload: structured-light scanner</li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- COMPATIBILITY -->
+<section id="compat" class="compat">
+  <p class="section-kicker section-kicker--light">04 &mdash; COMPATIBILITY</p>
+  <h2>Mounts to the arm you already have.</h2>
+  <p class="compat__body">REACH&#8209;15 inserts at the J5&#8594;J6 joint, keeping your cobot's native wrist geometry and controller motion profile intact. Utility pass-through (Ethernet, RS-485, 24VDC, shielded coax) runs internally, so your existing tool-flange sensors and end-effectors connect at the tip exactly as they would at the stock flange.</p>
+  <div class="compat__grid">
+    <div class="compat__card"><span>01</span>Confirm host arm's rated payload at 15 ft of added moment arm</div>
+    <div class="compat__card"><span>02</span>Select tip package: scanner, sensor cup, wand, or customer end-effector</div>
+    <div class="compat__card"><span>03</span>We ship a calibration routine tuned to your controller and application</div>
+  </div>
+</section>
+
+<!-- QUOTE / CTA -->
+<section id="quote" class="quote">
+  <div class="quote__inner">
+    <p class="section-kicker">05 &mdash; NEXT STEP</p>
+    <h2>Tell us what void you're trying to reach.</h2>
+    <p class="quote__sub">Send us the cavity dimensions, entry geometry, and payload you need at the tip. We'll come back with a fit assessment and lead time.</p>
+    <form class="quote__form" id="quoteForm">
+      <div class="form__row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form__row">
+        <label for="company">Company</label>
+        <input type="text" id="company" name="company" required>
+      </div>
+      <div class="form__row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form__row">
+        <label for="application">Application</label>
+        <select id="application" name="application">
+          <option>Wind turbine blade audit</option>
+          <option>Bridge box girder mapping</option>
+          <option>Silo / vat sampling</option>
+          <option>HVAC duct decontamination</option>
+          <option>Rocket fuselage inspection</option>
+          <option>Other deep-cavity application</option>
+        </select>
+      </div>
+      <div class="form__row form__row--full">
+        <label for="details">Cavity dimensions / entry geometry</label>
+        <textarea id="details" name="details" rows="4"></textarea>
+      </div>
+      <button type="submit" class="btn btn--primary">Request Fit Assessment</button>
+      <p class="form__note" id="formNote">This form is a static demo &mdash; wire it to Netlify Forms, Formspree, or your CRM before launch.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__mark">R15 <span>REACH&#8209;15</span></div>
+    <p>&copy; 2026 REACH&#8209;15. Specifications subject to change without notice. Not affiliated with FANUC Corporation.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
